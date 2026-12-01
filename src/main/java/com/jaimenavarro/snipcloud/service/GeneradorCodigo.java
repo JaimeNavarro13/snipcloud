@@ -1,7 +1,10 @@
 package com.jaimenavarro.snipcloud.service;
 
+import org.springframework.stereotype.Service;
+
 import java.util.Random;
 
+@Service
 public class GeneradorCodigo {
     // Todos los caracteres que puede tener un código.
     private static final String CARACTERES = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";

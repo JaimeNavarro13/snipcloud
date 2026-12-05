@@ -5,6 +5,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Optional;
 
 @Service
 public class LinkService {
@@ -32,5 +33,9 @@ public class LinkService {
 
         // 4. Devolver el Link
         return link;
+    }
+
+    public Optional<Link> buscar(String codigo) {
+        return Optional.ofNullable(enlaces.get(codigo));
     }
 }
